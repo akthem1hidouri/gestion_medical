@@ -6,7 +6,11 @@ import sys
 
 def main():
     """Run administrative tasks."""
+<<<<<<< HEAD
     os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'GestionCabinetMedical.settings')
+=======
+    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'gestionmedical.settings')
+>>>>>>> d4eb683dd6d96fbee31f0901a63e748fd5f16963
     try:
         from django.core.management import execute_from_command_line
     except ImportError as exc:
